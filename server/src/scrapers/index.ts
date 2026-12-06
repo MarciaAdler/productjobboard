@@ -15,6 +15,7 @@ import { placeholderScraper } from './placeholder';
 import { ripplingScraper } from './rippling';
 import { jobicyScraper } from './jobicy';
 import { weworkremotelyScraper } from './weworkremotely';
+import { speedrunScraper } from './speedrun';
 import { isUSOrRemote } from '../utils/filterUS';
 import { getIndustry } from '../constants/industries';
 
@@ -36,6 +37,7 @@ const SCRAPERS: Array<{ name: string; fn: Scraper }> = [
   { name: 'rippling', fn: ripplingScraper },
   { name: 'jobicy', fn: jobicyScraper },
   { name: 'weworkremotely', fn: weworkremotelyScraper },
+  { name: 'speedrun (a16z)', fn: speedrunScraper },
   { name: 'placeholder', fn: placeholderScraper },
 ];
 

@@ -22,7 +22,8 @@ export type AtsSource =
   | 'manatal'
   | 'rippling'
   | 'jobicy'
-  | 'weworkremotely';
+  | 'weworkremotely'
+  | 'speedrun';
 
 export interface Job {
   id: string;

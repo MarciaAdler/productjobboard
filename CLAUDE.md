@@ -1,10 +1,10 @@
 # ProductJobs
 
-A product job board that aggregates live product roles (PM, Designer, Analyst, Owner, etc.) from 13 sources, filtered to US + global remote, and presented in a polished, branded interface.
+A product job board that aggregates live product roles (PM, Designer, Analyst, Owner, etc.) from 15 sources, filtered to US + global remote, and presented in a polished, branded interface.
 
 ## What it does
 
-- Aggregates product jobs from 13 sources (see coverage table below)
+- Aggregates product jobs from 15 sources (see coverage table below)
 - Includes all product roles: PM, Product Designer, Product Owner, Product Analyst, Product Scientist, PMM, Product Ops, etc.
 - Filters to US + remote only — non-US roles excluded server-side
 - Salary shown on every card — "Salary not listed" when undisclosed
@@ -75,6 +75,7 @@ productjobboard/
 | Rippling | ✅ Active | 60+ company slugs, pay range API |
 | Jobicy | ✅ Active | `tag=product&geo=usa`, salary when listed |
 | We Work Remotely | ✅ Active | Product category RSS feed |
+| a16z speedrun | ✅ Active | speedrun-talent-network.com — speedrun + a16z portfolio + wider market, last 30d, product & design; links to original ATS |
 | Getro (VC boards) | 🔒 Needs API key | Insight Partners, Techstars, Primary VC |
 
 ## Expanding coverage
