@@ -53,4 +53,5 @@ export const ATS_LABELS: Record<string, string> = {
   rippling: 'Rippling',
   jobicy: 'Jobicy',
   weworkremotely: 'We Work Remotely',
+  speedrun: 'a16z speedrun',
 };
