@@ -12,8 +12,5 @@
   },
   "devDependencies": {
     "concurrently": "^8.2.2"
-  },
-  "dependencies": {
-    "@vercel/analytics": "^2.0.1"
   }
 }
